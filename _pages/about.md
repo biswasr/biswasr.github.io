@@ -31,4 +31,4 @@ Before joining [Dr. Reza Abbasi-Asl's lab](https://abbasilab.org/) at UCSF, I co
 
 I also maintain open-source implementations of my methods, including [CITS](https://github.com/abbasilab/cits) and [TimeAwarePC](https://github.com/shlizee/TimeAwarePC).
 
-Feel free to reach out at [rahul.biswas@ucsf.edu](mailto:rahul.biswas@ucsf.edu).
+Feel free to reach out through the [contact page](/contact/).
