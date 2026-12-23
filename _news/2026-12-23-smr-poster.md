@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Poster on AI-assisted skin lesion diagnosis accepted at the <a href="https://smrcongress.org/">Society for Melanoma Research Congress</a> (Boston, March 2027).
+Our work on AI-assisted skin lesion diagnosis was accepted for poster presentation at the <a href="https://smrcongress.org/">Society for Melanoma Research International Congress</a> (Boston, March 2027).
