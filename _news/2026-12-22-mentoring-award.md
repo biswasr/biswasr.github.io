@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Received the 2027 UCSF Dean's Award for Excellence in Mentoring, one of three postdoctoral scholars selected across UCSF.
+Selected as one of three postdoctoral scholars across UCSF for the 2027 Dean's Award for Excellence in Mentoring.
